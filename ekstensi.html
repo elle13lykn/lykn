@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pengertian & Fungsi Ekstensi Domain</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fb;
+      color: #222;
+      margin: 0;
+    }
+    header {
+      background-color: #1b3a57;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    nav {
+      background-color: #27496d;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+    nav a:hover {
+      background-color: #3c6382;
+    }
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      background-color: #fff;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1b3a57;
+      border-bottom: 2px solid #3c6382;
+      padding-bottom: 8px;
+    }
+    h3 {
+      color: #3c6382;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #e6eefc;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      background-color: #1b3a57;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pengertian & Fungsi Ekstensi Domain</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="domain.html">Domain</a>
+    <a href="hosting.html">Hosting</a>
+    <a href="ekstensi.html" aria-current="page">Ekstensi</a>
+    <a href="penyedia.html">Penyedia</a>
+  </nav>
+
+  <div class="wrap">
+    <div class="card">
+      <main>
+          <h2 id="pengertian">🌐Pengertian Ekstensi Domain</h2>
+          <p>Ekstensi domain, sering disebut <strong>Top Level Domain (TLD)</strong>, adalah segmen terakhir dari nama domain yang muncul setelah titik (<code>.</code>). Contoh: pada <code>www.google.com</code>, ekstensi-nya adalah <code>.com</code>.</p>
+          <p>Fungsi utama ekstensi adalah memberikan konteks — apakah sebuah situs bersifat komersial, pendidikan, organisasi, atau berafiliasi pada negara tertentu.</p>
+
+          <h2 id="struktur">Latar Belakang & Struktur Teknis</h2>
+          <p>Dalam hierarki DNS, TLD berada pada tingkat atas (root). Contoh struktur:</p>
+          <pre style="background:#fbfdff;padding:10px;border-radius:8px;border:1px solid #eef6ff;overflow:auto">
+www.example.co.id
+└── .id  → ccTLD (Country Code)
+    └── .co → sub-TLD / kategori
+        └── example → SLD (Second Level Domain)
+            └── www → subdomain
+          </pre>
+          <p>Nama domain dan ekstensi dikelola melalui sistem global yang diatur ICANN dan operator TLD (seperti Verisign untuk .com, PANDI untuk .id).</p>
+
+          <h2 id="jenis">🧩Jenis-Jenis Ekstensi Domain</h2>
+          <h3>1. gTLD (Generic TLD)</h3>
+          <p>Ekstensi umum dan global — tidak spesifik negara.</p>
+          <table>
+            <tr><th>Ekstensi</th><th>Makna</th><th>Contoh</th></tr>
+            <tr><td>.com</td><td>Commercial / bisnis</td><td>amazon.com, tokopedia.com</td></tr>
+            <tr><td>.org</td><td>Organisasi non-profit</td><td>wikipedia.org</td></tr>
+            <tr><td>.net</td><td>Jaringan / layanan</td><td>speedtest.net</td></tr>
+            <tr><td>.edu</td><td>Pendidikan (umumnya AS)</td><td>mit.edu</td></tr>
+          </table>
+
+          <h3>2. ccTLD (Country Code TLD)</h3>
+          <p>Ekstensi berdasar kode negara (dua huruf).</p>
+          <table>
+            <tr><th>Ekstensi</th><th>Negara</th><th>Contoh</th></tr>
+            <tr><td>.id</td><td>Indonesia</td><td>kompas.id</td></tr>
+            <tr><td>.jp</td><td>Jepang</td><td>rakuten.jp</td></tr>
+            <tr><td>.uk</td><td>Inggris</td><td>bbc.co.uk</td></tr>
+          </table>
+
+          <h3>3. sTLD (Sponsored TLD)</h3>
+          <p>Ekstensi yang dikelola sponsor khusus, biasanya memerlukan kualifikasi / verifikasi.</p>
+          <ul>
+            <li><strong>.edu</strong> – lembaga pendidikan (verifikasi institusi)</li>
+            <li><strong>.gov</strong> – badan pemerintahan (resmi)</li>
+            <li><strong>.mil</strong> – militer</li>
+          </ul>
+
+          <h3>4. nTLD (New gTLD)</h3>
+          <p>Ekstensi modern yang muncul sejak ICANN membuka pendaftaran gTLD baru; berguna untuk branding dan spesialisasi.</p>
+          <p>Contoh: <code>.store</code>, <code>.tech</code>, <code>.blog</code>, <code>.app</code>.</p>
+
+          <h2 id="fungsi">⚙️Fungsi Ekstensi Domain (Rinci)</h2>
+
+          <h3>A. Fungsi Identitas</h3>
+          <p>Ekstensi memberi indikasi tentang sifat situs: bisnis, organisasi, pendidikan, pemerintahan, atau personal. Contoh: <code>.org</code> → organisasi, <code>.store</code> → toko online.</p>
+
+          <h3>B. Fungsi Geografis</h3>
+          <p>ccTLD (mis. <code>.id</code>, <code>.sg</code>) menunjukkan lokasi atau target pasar. Ini berguna untuk strategi lokal dan membantu mesin pencari menyesuaikan hasil berdasarkan wilayah pengguna.</p>
+
+          <h3>C. Fungsi Keamanan & Kredibilitas</h3>
+          <p>Beberapa ekstensi memerlukan verifikasi (mis. <code>.go.id</code>, <code>.ac.id</code>, <code>.co.id</code>), sehingga domain tersebut cenderung lebih dipercaya dan sulit disalahgunakan.</p>
+
+          <h3>D. Fungsi Branding & Pemasaran</h3>
+          <p>Pemilihan TLD bisa memperkuat brand. Misalnya <code>startup.tech</code> memberi sinyal fokus teknologi, sementara <code>brand.store</code> menegaskan fungsi e-commerce.</p>
+
+          <h3>E. Fungsi SEO</h3>
+          <p>ccTLD membantu optimasi lokal (Local SEO). Google menganggap gTLD setara untuk ranking global, namun ccTLD tetap memberikan sinyal kuat untuk audiens lokal.</p>
+
+          <h3>F. Fungsi Teknis Dalam DNS</h3>
+          <p>TLD menentukan server otoritatif dan menjadi bagian dari root zone DNS. Operator TLD bertanggung jawab atas delegasi nama domain dan infrastruktur resolusi.</p>
+
+          <h2 id="contoh">Contoh Penggunaan & Rekomendasi</h2>
+          <table>
+            <tr><th>Tujuan</th><th>Ekstensi yang Direkomendasikan</th><th>Contoh</th></tr>
+            <tr><td>Bisnis global</td><td>.com, .net</td><td>tokopedia.com</td></tr>
+            <tr><td>Target pasar lokal (Indonesia)</td><td>.id, .co.id</td><td>tokopedia.id / perusahaan.co.id</td></tr>
+            <tr><td>Pendidikan</td><td>.edu, .ac.id</td><td>mit.edu / ugm.ac.id</td></tr>
+            <tr><td>Toko online</td><td>.store, .shop</td><td>brand.store</td></tr>
+            <tr><td>Startup teknologi</td><td>.tech, .io, .ai</td><td>startup.tech / product.ai</td></tr>
+          </table>
+
+          <div class="callout">
+            <strong>Catatan praktis:</strong> pilih TLD yang mudah diingat, sesuai tujuan, dan jika menargetkan pasar lokal, pertimbangkan ccTLD untuk keuntungan SEO lokal dan kepercayaan pengguna.
+          </div>
+
+          <h2 id="kesimpulan">💡Kesimpulan</h2>
+          <p>Ekstensi domain adalah komponen penting dari identitas digital. Selain menentukan kategori situs, ekstensi juga memengaruhi kredibilitas, persepsi pengguna, strategi pemasaran, dan optimasi pencarian lokal. Pemilihan ekstensi yang tepat harus mempertimbangkan target audiens, tujuan bisnis, dan aspek keamanan/verifikasi.</p>
+       <img src="ekstensi.jpg">
+        </main>
+
+  <footer>
+    &copy; 2025 EduWeb Hosting & Domain - Halaman: pengertian dan fungsi Ekstensi Domain
+  </footer>
+</body>
+</html>
